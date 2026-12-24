@@ -2,6 +2,8 @@
 
 A short strategy game about contagion. One bank fails, the banks that lent to it start to wobble, and you can only save a few.
 
+**[Open it in your browser](https://priyanshu-mishra.github.io/bank-run/)**
+
 ![Bank run](docs/screenshot.jpg)
 
 ## How to play
@@ -25,7 +27,9 @@ npm run dev
 
 ## Where things are
 
-Everything specific to it is in `src/room`. The page around it (`src/main.tsx`, `src/base.css`) is a thin frame.
+Everything specific to it is in `src/room`. The page around it (`src/main.tsx`, `src/base.css`) is a thin frame. [AGENTS.md](AGENTS.md) maps the files and gives the rules for changing them, and [LOG.md](LOG.md) records what changed and when.
+
+Every push to `main` runs the checks, builds the site and publishes it to GitHub Pages.
 
 ## Credits
 
